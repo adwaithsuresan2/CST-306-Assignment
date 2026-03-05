@@ -1,4 +1,4 @@
-# CST-306 Assignment — Amal K Philip
+# CST-306 Assignment — Adwaith Suresan 
 
 ## Part A: Recursion Tree Analysis — T(n) = 3T(n/3) + n
 
